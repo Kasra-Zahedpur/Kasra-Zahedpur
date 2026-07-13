@@ -22,4 +22,4 @@ Final-year Software Engineering student at the University of Canberra, intereste
 Teaching kids to code, managing a small retail business, and previously working in government policy and library services — a bit of a mixed bag, but it keeps things interesting.
 
 ## 📫 Get in touch
-- LinkedIn: [linkedin.com/in/kasra-zahedpur](https://linkedin.com)
+- LinkedIn: [[linkedin.com/in/kasra-zahedpur](https://www.linkedin.com/in/kasra-zahedpur-8b9343393/)]
