@@ -1,6 +1,6 @@
 # Hi, I'm Kasra 👋
 
-Final-year Software Engineering student at the University of Canberra, interested in networks, machine learning, and building things from scratch — from homelabs to edge AI.
+Software Engineer (recent graduate) interested in networks, machine learning, and building things from scratch, from homelabs to edge AI.
 
 ## 🎓 Background
 - 🇦🇺 Based in the ACT, Australia
@@ -19,7 +19,7 @@ Final-year Software Engineering student at the University of Canberra, intereste
 - 🔐 **I2P vs Tor Performance Analysis** — comparative research on latency and bandwidth across anonymity networks
 
 ## 💼 Also been up to
-Teaching kids to code, managing a small retail business, and previously working in government policy and library services — a bit of a mixed bag, but it keeps things interesting.
+Teaching kids to code, managing a small retail business, and previously working in government policy and library services. A bit of a mixed bag, but it keeps things interesting.
 
 ## 📫 Get in touch
-- LinkedIn: [[linkedin.com/in/kasra-zahedpur](https://www.linkedin.com/in/kasra-zahedpur-8b9343393/)]
+- LinkedIn: [linkedin.com/in/kasra-zahedpur](https://www.linkedin.com/in/kasra-zahedpur-8b9343393/)
